@@ -38,7 +38,7 @@ I'm a final-year Computer Science honours student at the **University of Jaffna*
 
 ### 6. 📊 SQL & Business KPI Analysis (`Walmart` & `Superstore` Case Studies)
 - Designed structured SQL queries using joins, CTEs, and window functions alongside Python exploratory workflows to extract operational KPIs and interactive dashboards.
-- 🔗 [View Project Repo](https://github.com/MohamedRishard/data-analyst-portfolio)
+- 🔗 *[View Project Repo](https://github.com/MohamedRishard/data-analyst-portfolio)*
 
 ---
 
