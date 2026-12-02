@@ -30,7 +30,13 @@ I'm a final-year Computer Science honours student at the **University of Jaffna*
 - Integrated OTP authentication, multi-role dashboards, and AI-assisted demand prediction using the **MERN Stack (MongoDB, Express, React, Node.js)** and **Gemini API**.
 - 🔗 *[View Project Repo](https://github.com/Sachi-ni/multi-salon-web-app)*
 
-### 5. 📊 SQL & Business KPI Analysis (`Walmart` & `Superstore` Case Studies)
+### 5. 🧠 Automated Research & Technical Briefing Synthesizer
+- Built a **$0/month** automated daily research pipeline that ingests 600+ technical RSS/arXiv feeds, deduplicates canonical URLs against **Google Sheets**, synthesizes structured takeaways with **Gemini 3.5 Flash-Lite** (`responseSchema`), and emails responsive HTML digests via **Resend**.
+- Orchestrated with self-hosted **n8n** (**Docker** on **Render**) backed by **Neon Serverless PostgreSQL**, with **Node.js** Code nodes handling URL canonicalization, HTML sanitization, and post-delivery state commits.
+- Tuned Node.js V8 heap limits and single-process execution for stability inside Render's 512 MB Free tier, paired with automated wake-up scheduling.
+- 🔗 *[View Project Repo](https://github.com/MohamedRishard/research-synthesizer)*
+
+### 6. 📊 SQL & Business KPI Analysis (`Walmart` & `Superstore` Case Studies)
 - Designed structured SQL queries using joins, CTEs, and window functions alongside Python exploratory workflows to extract operational KPIs and interactive dashboards.
 - 🔗 [View Project Repo](https://github.com/MohamedRishard/data-analyst-portfolio)
 
